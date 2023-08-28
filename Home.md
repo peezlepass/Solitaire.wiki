@@ -1,8 +1,12 @@
 
 
-![Onlyacescangoup](https://github.com/peezlepass/Solitaire/assets/104982744/d1c0660a-88d0-47af-aa1b-33e14e7c3304)
-<img width="1718" alt="GreenO" src="https://github.com/peezlepass/Solitaire/assets/104982744/00cbb706-71e5-4062-9143-ed08ba5bbf50">
-![Draggingfromdeck](https://github.com/peezlepass/Solitaire/assets/104982744/e03efe09-9ef1-4a21-985e-a886b64ca59f)
-![Cardbelongstoitsuppervalue](https://github.com/peezlepass/Solitaire/assets/104982744/14840dc7-0ae1-4131-a551-5938e85c41b1)
-![KforaKingplace](https://github.com/peezlepass/Solitaire/assets/104982744/fcbdf1ca-1b2c-4bfb-a035-876b7ba918b3)
-<img width="1718" alt="GreenO" src="https://github.com/peezlepass/Solitaire/assets/104982744/896ace74-9669-40b3-9522-ec44958f5f90">
+![Onlyacescangoup](https://github.com/peezlepass/Solitaire/assets/104982744/daae134d-5e4b-4e84-ad04-57955ae7eb10)
+<img width="1718" alt="GreenO" src="https://github.com/peezlepass/Solitaire/assets/104982744/d5126527-9be6-4a6e-af10-907ae53358ec">
+![KforaKingplace](https://github.com/peezlepass/Solitaire/assets/104982744/7ea686b6-bbfe-4af2-9ed4-0da1d6fccac2)
+![Movingcolumns](https://github.com/peezlepass/Solitaire/assets/104982744/3c4129e7-a8b6-48c3-a298-72964704a6fd)
+![Cardbelongstoitsuppervalue](https://github.com/peezlepass/Solitaire/assets/104982744/19fac72b-e5d4-4bbd-b8de-36ac46f2d1c8)
+![Draggingfromdeck](https://github.com/peezlepass/Solitaire/assets/104982744/f78949f9-17df-4f51-ae71-97e05db02076)
+![MovingFromAndToSpacesForAces](https://github.com/peezlepass/Solitaire/assets/104982744/5370b097-6789-4c3b-9718-06ae6469469c)
+<img width="1715" alt="RedX" src="https://github.com/peezlepass/Solitaire/assets/104982744/cca16f97-8b90-4182-b0ae-0ffdde3b80d6">
+![Win](https://github.com/peezlepass/Solitaire/assets/104982744/c49c5ca7-fd38-4e20-ae09-683623bb4364)
+<img width="1726" alt="WinPicture" src="https://github.com/peezlepass/Solitaire/assets/104982744/34c064f2-62ec-4f29-b2b5-2cffa37c68b1">
